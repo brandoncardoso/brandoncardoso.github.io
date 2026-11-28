@@ -14,6 +14,7 @@ Monthly (:crossed_fingers:) movie night with my doggies. Started during COVID-19
 
 |  # | Date         | Theme                             | Movie                                                                                                           | Year |
 |---:|--------------|-----------------------------------|-----------------------------------------------------------------------------------------------------------------|-----:|
+| 67 | Nov 27, 2026 | Cult (Robert)                     | [Mandy](https://www.themoviedb.org/movie/460885-mandy)                                                          | 2018 |
 | 66 | Oct 30, 2026 | Heist (Matt)                      | [Reservoir Dogs](https://www.themoviedb.org/movie/500-reservoir-dogs)                                           | 1992 |
 | 65 | Sep 25, 2026 | Revenge (Brandon)                 | [Cape Fear](https://www.themoviedb.org/movie/1598-cape-fear)                                                    | 1991 |
 | 64 | Aug 28, 2026 | Good Vibes (Daniel)               | [Bill & Ted's Excellent Adventure](https://www.themoviedb.org/movie/1648)                                       | 1989 |
